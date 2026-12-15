@@ -126,10 +126,10 @@ fast-forwards the rest. To add a project, run
 
 ### Shared Environments
 
-| Environment       | ID                         | Holds                                                                                          |
-| ----------------- | -------------------------- | ---------------------------------------------------------------------------------------------- |
-| Apple Development | b5zkkwxuutlttwbrv5xhgojye4 | Apple team ID, App Store Connect key, Developer ID certificate, notarisation key               |
-| Shared            | 3i642eynjpsx2uctyqlexobgge | Account-level tokens: Supabase, GitHub, Linear, Vapi, Twilio, Recraft, Homebrew tap deploy key |
+| Environment       | ID                         | Holds                                                                                                                        |
+| ----------------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Apple Development | b5zkkwxuutlttwbrv5xhgojye4 | Apple team ID, App Store Connect key, Developer ID certificate, notarisation key                                             |
+| Shared            | 3i642eynjpsx2uctyqlexobgge | Account-level tokens: Supabase, GitHub, Linear, Vercel, Recraft, Resend, DigitalOcean, Hugging Face, Homebrew tap deploy key |
 
 ## Deployment
 
