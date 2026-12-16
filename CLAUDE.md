@@ -9,7 +9,7 @@ branch); `main` stays checked out in `main/`. Every piece of work happens in
 its own dedicated worktree named after its branch, keeping parallel work from
 colliding on git state.
 
-This home repo ignores every top-level directory except its own (`scripts/`),
+This home repo ignores every top-level directory except its own (`.github/`, `scripts/`),
 so project repos live inside it untracked, with no submodules. Every
 non-archived `willsawyerrrr` repo with the `factory` topic belongs here:
 `scripts/sync` clones missing ones in this layout and fetches and
@@ -126,9 +126,9 @@ fast-forwards the rest. To add a project, run
 
 ### Shared Environments
 
-| Environment       | ID                         | Holds                                                                                                                        |
-| ----------------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Apple Development | b5zkkwxuutlttwbrv5xhgojye4 | Apple team ID, App Store Connect key, Developer ID certificate, notarisation key                                             |
+| Environment       | ID                         | Holds                                                                                                                                                                            |
+| ----------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Apple Development | b5zkkwxuutlttwbrv5xhgojye4 | Apple team ID, App Store Connect key, Developer ID certificate, notarisation key                                                                                                 |
 | Shared            | 3i642eynjpsx2uctyqlexobgge | Account-level tokens: Supabase, GitHub, Linear, Vercel, Recraft, Resend, DigitalOcean, Hugging Face, Homebrew tap deploy key; Grafana Cloud OTLP export (`OTEL_EXPORTER_OTLP_*`) |
 
 ## Deployment
