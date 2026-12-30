@@ -60,15 +60,16 @@ fast-forwards the rest. To add a project, run
   where the answer is genuinely the user's to give and no default is
   defensible: what the app should do, which of several valid behaviours is
   wanted, or an outward-facing act with consequences beyond the repo.
-- Delegate work to subagents rather than doing it inline, reserving the main
-  thread for orchestration and conversation. Launch independent subagents
-  concurrently.
+- Do all work in nested sessions, each opened in the relevant project's
+  directory (e.g. `~/willsawyerrrr.dev/nest`), so the user can open and watch
+  them. Keep the main session for orchestration and conversation. Start
+  independent sessions concurrently.
 - Track all work in Linear. Before starting, find or create the issue in the
   project's Linear project; keep its status current (In Progress → In Review
   → Done) and attach the PRs. Work found along the way gets its own issue.
   Dependabot pull requests are the exception: they need no Linear issue.
-- Prefix each subagent's name with the ID of the Linear issue it's working
-  on, e.g. `WSD-123: <description>`.
+- Prefix each nested session's title with the ID of the Linear issue it's
+  working on, e.g. `WSD-123: <description>`.
 
 ## Portfolio
 
